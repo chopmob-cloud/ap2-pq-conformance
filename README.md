@@ -62,3 +62,11 @@ Canonicalization Scheme), an IETF standard edited by Anders Rundgren; AlgoVoi do
 claim authorship of RFC 8785 itself.
 
 AlgoVoi (chopmob-cloud) - https://docs.algovoi.co.uk
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-substrate-pqc`](https://github.com/chopmob-cloud/algovoi-substrate-pqc): the substrate-author layer for JCS plus PQC integration
+- [`algovoi-jcs-conformance-vectors`](https://github.com/chopmob-cloud/algovoi-jcs-conformance-vectors): the cross-language JCS conformance vector sets
+- [`algovoi-rfc9421-conformance`](https://github.com/chopmob-cloud/algovoi-rfc9421-conformance): the cross-language RFC 9421 conformance battery
+<!-- related:end -->
